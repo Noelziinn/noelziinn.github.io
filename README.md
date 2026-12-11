@@ -2,6 +2,9 @@
 
 Site estático em HTML5, CSS3 e JavaScript puro. Abrir `index.html` diretamente já funciona.
 
+**Site publicado:** https://noelziinn.github.io/
+**Repositório:** https://github.com/Noelziinn/noelziinn.github.io
+
 ## Estrutura
 
 ```
