@@ -1,377 +1,702 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfólio de NoelZiinn Scott — sites, landing pages e bots Discord.">
-  <title>NoelZiinn Scott | Portfólio</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfólio de NoelZiinn Scott — sites, landing pages e bots Discord."
+    />
+    <title>NoelZiinn Scott | Portfólio</title>
 
-  <!-- Preview de link (Open Graph / Twitter) -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="NoelZiinn Scott | Portfólio">
-  <meta property="og:title" content="NoelZiinn Scott | Portfólio — Sites, Bots Discord & Projetos">
-  <meta property="og:description" content="Portfólio de NoelZiinn Scott: sites, landing pages e bots Discord. Código limpo, automação e projetos como NStoreBots e LinkB.">
-  <meta property="og:url" content="https://noelziinn.github.io/">
-  <meta property="og:image" content="https://noelziinn.github.io/assets/imagens/og-preview.png">
-  <meta property="og:image:secure_url" content="https://noelziinn.github.io/assets/imagens/og-preview.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NoelZiinn Scott — sites, bots Discord e projetos">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="NoelZiinn Scott | Portfólio — Sites, Bots Discord & Projetos">
-  <meta name="twitter:description" content="Portfólio de NoelZiinn Scott: sites, landing pages e bots Discord.">
-  <meta name="twitter:image" content="https://noelziinn.github.io/assets/imagens/og-preview.png">
-  <meta name="theme-color" content="#0E2C47">
-  <link rel="icon" type="image/png" href="assets/imagens/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Fredoka:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body class="is-loading">
+    <!-- Preview de link (Open Graph / Twitter) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NoelZiinn Scott | Portfólio" />
+    <meta
+      property="og:title"
+      content="NoelZiinn Scott | Portfólio — Sites, Bots Discord & Projetos"
+    />
+    <meta
+      property="og:description"
+      content="Portfólio de NoelZiinn Scott: sites, landing pages e bots Discord. Código limpo, automação e projetos como NStoreBots e LinkB."
+    />
+    <meta property="og:url" content="https://noelziinn.github.io/" />
+    <meta
+      property="og:image"
+      content="https://noelziinn.github.io/assets/imagens/og-preview.png"
+    />
+    <meta
+      property="og:image:secure_url"
+      content="https://noelziinn.github.io/assets/imagens/og-preview.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="NoelZiinn Scott — sites, bots Discord e projetos"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="NoelZiinn Scott | Portfólio — Sites, Bots Discord & Projetos"
+    />
+    <meta
+      name="twitter:description"
+      content="Portfólio de NoelZiinn Scott: sites, landing pages e bots Discord."
+    />
+    <meta
+      name="twitter:image"
+      content="https://noelziinn.github.io/assets/imagens/og-preview.png"
+    />
+    <meta name="theme-color" content="#0E2C47" />
+    <link rel="icon" type="image/png" href="assets/imagens/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Fredoka:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="is-loading">
+    <!-- ===================== BIBLIOTECA DE ÍCONES ===================== -->
+    <svg class="ico-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="i-code" viewBox="0 0 24 24">
+        <path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" />
+      </symbol>
+      <symbol id="i-terminal" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="16" rx="2" />
+        <path d="m7 9 3 3-3 3M13 15h4" />
+      </symbol>
+      <symbol id="i-braces" viewBox="0 0 24 24">
+        <path
+          d="M9 4c-2 0-3 1-3 3v2c0 1-.5 2-2 2 1.5 0 2 1 2 2v2c0 2 1 3 3 3M15 4c2 0 3 1 3 3v2c0 1 .5 2 2 2-1.5 0-2 1-2 2v2c0 2-1 3-3 3"
+        />
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4" />
+        <path d="M4 21c0-4 3.6-6 8-6s8 2 8 6" />
+      </symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24">
+        <path d="M13 2 5 13h6l-1 9 9-12h-6l1-8z" />
+      </symbol>
+      <symbol id="i-bulb" viewBox="0 0 24 24">
+        <path
+          d="M9 18h6M10 21h4M8.5 15.5A6 6 0 1 1 15.5 15.5c-.8.6-1 1.4-1 2.5h-5c0-1.1-.2-1.9-1-2.5z"
+        />
+      </symbol>
+      <symbol id="i-store" viewBox="0 0 24 24">
+        <path d="M4 9h16l-1-5H5L4 9zM5 9v11h14V9M9 20v-6h6v6" />
+        <path
+          d="M4 9c0 1.5 1 2.5 2.5 2.5S9 10.5 9 9c0 1.5 1 2.5 2.5 2.5S14 10.5 14 9c0 1.5 1 2.5 2.5 2.5S19 10.5 19 9"
+        />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="m3 7 9 6 9-6" />
+      </symbol>
+      <symbol id="i-robot" viewBox="0 0 24 24">
+        <rect x="4" y="8" width="16" height="12" rx="4" />
+        <path d="M12 8V4M9 4h6" />
+        <circle cx="9" cy="14" r="1.3" fill="currentColor" stroke="none" />
+        <circle cx="15" cy="14" r="1.3" fill="currentColor" stroke="none" />
+        <path d="M9.5 17.5h5" />
+      </symbol>
+      <symbol id="i-browser" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="16" rx="3" />
+        <path d="M3 9h18" />
+        <circle cx="6.5" cy="6.5" r=".8" fill="currentColor" stroke="none" />
+        <circle cx="9" cy="6.5" r=".8" fill="currentColor" stroke="none" />
+      </symbol>
+      <symbol id="i-palette" viewBox="0 0 24 24">
+        <path
+          d="M12 3a9 9 0 1 0 0 18c1.2 0 2-.8 2-1.8 0-1.5-1.2-1.7-1.2-3 0-.9.7-1.6 1.7-1.6H17a4 4 0 0 0 4-4c0-4.5-4-7.6-9-7.6z"
+        />
+        <circle cx="7.5" cy="11" r="1" />
+        <circle cx="10" cy="7" r="1" />
+        <circle cx="15" cy="7" r="1" />
+        <circle cx="17.5" cy="11" r="1" />
+      </symbol>
+      <symbol id="i-server" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="7" rx="2" />
+        <rect x="3" y="13" width="18" height="7" rx="2" />
+        <path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6" />
+      </symbol>
+      <symbol id="i-html" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="16" rx="2" />
+        <path d="m9 9-3 3 3 3M15 9l3 3-3 3" />
+      </symbol>
+      <symbol id="i-rocket" viewBox="0 0 24 24">
+        <path
+          d="M5 15c-1 2-1 4-1 4s2 0 4-1M9 19c2-1 3-3 3-3M14 4c4 1 6 3 6 6 0 4-4 8-9 9l-3-3c1-5 5-9 9-9z"
+        />
+        <circle cx="15" cy="9" r="1.8" />
+      </symbol>
+      <symbol id="i-discord" viewBox="0 0 24 24">
+        <path
+          d="M20 5.3A17 17 0 0 0 15.8 4l-.3.6a13 13 0 0 1 3.7 1.9 15.6 15.6 0 0 0-13.4 0A13 13 0 0 1 9.5 4.6L9.2 4A17 17 0 0 0 5 5.3C2.6 8.9 2 12.4 2.3 15.9a17 17 0 0 0 5.2 2.6l1-1.7a11 11 0 0 1-1.7-.8l.4-.3a12 12 0 0 0 10.6 0l.4.3a11 11 0 0 1-1.7.8l1 1.7a17 17 0 0 0 5.2-2.6c.4-4-.6-7.5-2.7-10.6zM9 14c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"
+          fill="currentColor"
+          stroke="none"
+        />
+      </symbol>
+      <symbol id="i-github" viewBox="0 0 24 24">
+        <path
+          d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.69c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"
+          fill="currentColor"
+          stroke="none"
+        />
+      </symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none" />
+      </symbol>
+      <symbol id="i-link" viewBox="0 0 24 24">
+        <path
+          d="M10 13a5 5 0 0 0 7.5.5l2-2A5 5 0 0 0 12.5 4l-1.2 1.2M14 11a5 5 0 0 0-7.5-.5l-2 2A5 5 0 0 0 11.5 20l1.2-1.2"
+        />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </symbol>
+    </svg>
 
-  <!-- ===================== BIBLIOTECA DE ÍCONES ===================== -->
-  <svg class="ico-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
-    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></symbol>
-    <symbol id="i-braces" viewBox="0 0 24 24"><path d="M9 4c-2 0-3 1-3 3v2c0 1-.5 2-2 2 1.5 0 2 1 2 2v2c0 2 1 3 3 3M15 4c2 0 3 1 3 3v2c0 1 .5 2 2 2-1.5 0-2 1-2 2v2c0 2-1 3-3 3"/></symbol>
-    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></symbol>
-    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 5 13h6l-1 9 9-12h-6l1-8z"/></symbol>
-    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M8.5 15.5A6 6 0 1 1 15.5 15.5c-.8.6-1 1.4-1 2.5h-5c0-1.1-.2-1.9-1-2.5z"/></symbol>
-    <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9h16l-1-5H5L4 9zM5 9v11h14V9M9 20v-6h6v6"/><path d="M4 9c0 1.5 1 2.5 2.5 2.5S9 10.5 9 9c0 1.5 1 2.5 2.5 2.5S14 10.5 14 9c0 1.5 1 2.5 2.5 2.5S19 10.5 19 9"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
-    <symbol id="i-robot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="4"/><path d="M12 8V4M9 4h6"/><circle cx="9" cy="14" r="1.3" fill="currentColor" stroke="none"/><circle cx="15" cy="14" r="1.3" fill="currentColor" stroke="none"/><path d="M9.5 17.5h5"/></symbol>
-    <symbol id="i-browser" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18"/><circle cx="6.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/><circle cx="9" cy="6.5" r=".8" fill="currentColor" stroke="none"/></symbol>
-    <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 2-.8 2-1.8 0-1.5-1.2-1.7-1.2-3 0-.9.7-1.6 1.7-1.6H17a4 4 0 0 0 4-4c0-4.5-4-7.6-9-7.6z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7" r="1"/><circle cx="17.5" cy="11" r="1"/></symbol>
-    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/></symbol>
-    <symbol id="i-html" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m9 9-3 3 3 3M15 9l3 3-3 3"/></symbol>
-    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M5 15c-1 2-1 4-1 4s2 0 4-1M9 19c2-1 3-3 3-3M14 4c4 1 6 3 6 6 0 4-4 8-9 9l-3-3c1-5 5-9 9-9z"/><circle cx="15" cy="9" r="1.8"/></symbol>
-    <symbol id="i-discord" viewBox="0 0 24 24"><path d="M20 5.3A17 17 0 0 0 15.8 4l-.3.6a13 13 0 0 1 3.7 1.9 15.6 15.6 0 0 0-13.4 0A13 13 0 0 1 9.5 4.6L9.2 4A17 17 0 0 0 5 5.3C2.6 8.9 2 12.4 2.3 15.9a17 17 0 0 0 5.2 2.6l1-1.7a11 11 0 0 1-1.7-.8l.4-.3a12 12 0 0 0 10.6 0l.4.3a11 11 0 0 1-1.7.8l1 1.7a17 17 0 0 0 5.2-2.6c.4-4-.6-7.5-2.7-10.6zM9 14c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z" fill="currentColor" stroke="none"/></symbol>
-    <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.69c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" fill="currentColor" stroke="none"/></symbol>
-    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></symbol>
-    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l2-2A5 5 0 0 0 12.5 4l-1.2 1.2M14 11a5 5 0 0 0-7.5-.5l-2 2A5 5 0 0 0 11.5 20l1.2-1.2"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  </svg>
+    <!-- ===================== ABERTURA / LOADER ===================== -->
+    <div class="loader" id="loader" aria-label="Carregando portfólio">
+      <div class="loader-grid"></div>
+      <div class="loader-orb loader-orb--1"></div>
+      <div class="loader-orb loader-orb--2"></div>
+      <div class="loader-orb loader-orb--3"></div>
 
-  <!-- ===================== ABERTURA / LOADER ===================== -->
-  <div class="loader" id="loader" aria-label="Carregando portfólio">
-    <div class="loader-grid"></div>
-    <div class="loader-orb loader-orb--1"></div>
-    <div class="loader-orb loader-orb--2"></div>
-    <div class="loader-orb loader-orb--3"></div>
+      <div class="loader-stage">
+        <div class="loader-ring loader-ring--a"></div>
+        <div class="loader-ring loader-ring--b"></div>
+        <img
+          src="assets/imagens/about-cutout.png"
+          alt="Ilustração de NoelZiinn"
+          class="loader-character"
+        />
+        <span class="loader-spark loader-spark--1">✦</span>
+        <span class="loader-spark loader-spark--2">✧</span>
+        <span class="loader-spark loader-spark--3">✦</span>
+      </div>
 
-    <div class="loader-stage">
-      <div class="loader-ring loader-ring--a"></div>
-      <div class="loader-ring loader-ring--b"></div>
-      <img src="assets/imagens/about-cutout.png" alt="Ilustração de NoelZiinn" class="loader-character">
-      <span class="loader-spark loader-spark--1">✦</span>
-      <span class="loader-spark loader-spark--2">✧</span>
-      <span class="loader-spark loader-spark--3">✦</span>
+      <div class="loader-copy">
+        <span class="loader-hello">Bem-vindo ao meu</span>
+        <h1 class="loader-title">portfolio</h1>
+        <span class="loader-signature">NoelZiinn Scott</span>
+      </div>
     </div>
 
-    <div class="loader-copy">
-      <span class="loader-hello">Bem-vindo ao meu</span>
-      <h1 class="loader-title">portfolio</h1>
-      <span class="loader-signature">NoelZiinn Scott</span>
-    </div>
-  </div>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
 
-  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
-
-  <!-- ===================== HEADER ===================== -->
-  <header class="site-header" id="header">
-    <a href="#inicio" class="brand" aria-label="Início">
-      <span class="brand-mark">NS</span>
-      <span class="brand-name">NoelZiinn <em>Scott</em></span>
-    </a>
-
-    <nav class="nav" id="nav" aria-label="Navegação principal">
-      <a href="#inicio" class="nav-link active">Início</a>
-      <a href="#sobre" class="nav-link">Sobre</a>
-      <a href="#skills" class="nav-link">Skills</a>
-      <a href="#projetos" class="nav-link">Projetos</a>
-      <a href="#contato" class="nav-link">Contato</a>
-    </nav>
-
-    <a href="#contato" class="btn btn--pill btn--primary header-cta">
-      Vamos conversar
-      <svg class="ico"><use href="#i-arrow"/></svg>
-    </a>
-
-    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </header>
-
-  <main>
-    <!-- ===================== HERO ===================== -->
-    <section class="hero" id="inicio">
-      <div class="hero-bg">
-        <span class="blob blob--1"></span>
-        <span class="blob blob--2"></span>
-        <span class="blob blob--3"></span>
-        <span class="hero-grid"></span>
-      </div>
-
-      <aside class="social-rail" aria-label="Minhas redes">
-        <span class="rail-line"></span>
-        <a href="https://www.instagram.com/noelziinn.lp/" target="_blank" rel="noopener" data-label="Instagram" aria-label="Instagram"><svg class="ico"><use href="#i-instagram"/></svg></a>
-        <a href="https://github.com/Noelziinn" target="_blank" rel="noopener" data-label="GitHub" aria-label="GitHub"><svg class="ico"><use href="#i-github"/></svg></a>
-        <a href="https://discord.com/users/noelziinn" target="_blank" rel="noopener" data-label="Discord: noelziinn" aria-label="Discord"><svg class="ico"><use href="#i-discord"/></svg></a>
-        <a href="https://linkb-bio.vercel.app" target="_blank" rel="noopener" data-label="LinkB" aria-label="LinkB"><svg class="ico"><use href="#i-link"/></svg></a>
-        <span class="rail-line"></span>
-      </aside>
-
-      <div class="hero-inner container">
-        <div class="hero-copy">
-          <span class="kicker reveal">Olá, eu sou <svg class="ico kicker-ico"><use href="#i-code"/></svg></span>
-          <h1 class="hero-title reveal">
-            <span class="hero-title-line">NoelZiinn</span>
-            <span class="hero-title-line hero-title-line--script">Scott <span class="dev-badge"><svg class="ico"><use href="#i-code"/></svg></span></span>
-          </h1>
-          <div class="role-pills reveal">
-            <span>Bot Developer</span>
-            <span>Web Developer</span>
-            <span>Problem Solver</span>
-          </div>
-          <p class="hero-text reveal">
-            Eu crio <strong>experiências digitais modernas</strong> — bots Discord, sites e
-            landing pages com código limpo, automação e implementações criativas.
-          </p>
-          <div class="hero-actions reveal">
-            <a href="#projetos" class="btn btn--primary btn--glow">Ver projetos <span>→</span></a>
-            <a href="#sobre" class="btn btn--ghost">Sobre mim <span>→</span></a>
-          </div>
-          <div class="hero-stats reveal">
-            <div><strong>Sites</strong><span>e landing pages</span></div>
-            <div><strong>Bots</strong><span>para Discord</span></div>
-            <div><strong>Code</strong><span>JS, Node e Python</span></div>
-          </div>
-        </div>
-
-        <div class="hero-visual reveal" id="heroVisual">
-          <div class="visual-glow"></div>
-          <div class="visual-ring visual-ring--1"></div>
-          <div class="visual-ring visual-ring--2"></div>
-          <div class="visual-disc"></div>
-          <img src="assets/imagens/about-cutout.png" alt="NoelZiinn Scott" class="visual-character" draggable="false">
-
-          <a href="https://github.com/Noelziinn" target="_blank" rel="noopener" class="float-card float-card--nstore tilt" data-depth="18">
-            <img src="assets/imagens/NStore.png" alt="NStore">
-          </a>
-          <a href="https://linkb-bio.vercel.app" target="_blank" rel="noopener" class="float-card float-card--link tilt" data-depth="24">
-            <img src="assets/imagens/linkB.png" alt="LinkB">
-            <span>LinkB</span>
-          </a>
-          <div class="float-chip float-chip--code"><svg class="ico"><use href="#i-code"/></svg></div>
-          <div class="float-chip float-chip--braces"><svg class="ico"><use href="#i-braces"/></svg></div>
-          <div class="float-chip float-chip--star">✦</div>
-        </div>
-      </div>
-
-      <div class="quick-cards container">
-        <a href="#sobre" class="quick-card tilt reveal">
-          <span class="quick-icon"><svg class="ico"><use href="#i-user"/></svg></span>
-          <span class="quick-body"><strong>Sobre mim</strong><small>Quem está por trás</small></span>
-          <span class="quick-arrow"><svg class="ico"><use href="#i-arrow"/></svg></span>
-        </a>
-        <a href="#skills" class="quick-card tilt reveal">
-          <span class="quick-icon"><svg class="ico"><use href="#i-bolt"/></svg></span>
-          <span class="quick-body"><strong>Skills</strong><small>Ferramentas que uso</small></span>
-          <span class="quick-arrow"><svg class="ico"><use href="#i-arrow"/></svg></span>
-        </a>
-        <a href="#projetos" class="quick-card tilt reveal">
-          <span class="quick-icon"><svg class="ico"><use href="#i-bulb"/></svg></span>
-          <span class="quick-body"><strong>Projetos</strong><small>Experiências reais</small></span>
-          <span class="quick-arrow"><svg class="ico"><use href="#i-arrow"/></svg></span>
-        </a>
-        <a href="#projetos" class="quick-card tilt reveal">
-          <span class="quick-icon"><svg class="ico"><use href="#i-store"/></svg></span>
-          <span class="quick-body"><strong>NStore</strong><small>Minha marca de loja</small></span>
-          <span class="quick-arrow"><svg class="ico"><use href="#i-arrow"/></svg></span>
-        </a>
-        <a href="#contato" class="quick-card tilt reveal">
-          <span class="quick-icon"><svg class="ico"><use href="#i-mail"/></svg></span>
-          <span class="quick-body"><strong>Contato</strong><small>Vamos criar algo</small></span>
-          <span class="quick-arrow"><svg class="ico"><use href="#i-arrow"/></svg></span>
-        </a>
-      </div>
-
-      <a href="#sobre" class="scroll-hint" aria-label="Rolar para baixo">
-        <span>role para baixo</span>
-        <span class="mouse"><i></i></span>
+    <!-- ===================== HEADER ===================== -->
+    <header class="site-header" id="header">
+      <a href="#inicio" class="brand" aria-label="Início">
+        <span class="brand-mark">NS</span>
+        <span class="brand-name">NoelZiinn <em>Scott</em></span>
       </a>
-    </section>
 
-    <!-- ===================== SOBRE ===================== -->
-    <section class="section about" id="sobre">
-      <div class="container about-grid">
-        <div class="about-media reveal">
-          <div class="banner-frame tilt">
-            <img src="assets/imagens/thumb.jpeg" alt="Banner NoelZiinn Scott">
-            <span class="frame-gloss"></span>
-          </div>
-          <div class="about-badge">
-            <img src="assets/imagens/about.png" alt="Foto de perfil de NoelZiinn">
-          </div>
-        </div>
-        <div class="about-copy reveal">
-          <span class="section-label">01 — SOBRE MIM</span>
-          <h2 class="section-title">Criando com <em>propósito</em> e código</h2>
-          <p class="section-text">
-            Sou desenvolvedor focado em criar produtos digitais com
-            <strong>código limpo</strong> e <strong>funcionalidade</strong>. Trabalho com bots
-            Discord, Web Sites e Landing Pages — entre outras áreas.
-          </p>
-          <p class="section-text">
-            Também sou o criador da <strong>NStoreBots</strong>, marca focada em bots para
-            Discord, e do <strong>LinkB</strong>, um site para você organizar seus links, e deixar
-            um link na bio, LinkB ainda está em desenvolvimento.
-          </p>
-          <div class="about-tags">
-            <span>JavaScript</span><span>Node.js</span><span>Python</span><span>Automação</span>
-          </div>
-          <a href="#contato" class="btn btn--primary">Vamos trabalhar juntos <span>→</span></a>
-        </div>
-      </div>
-    </section>
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="#inicio" class="nav-link active">Início</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
 
-    <!-- ===================== SKILLS ===================== -->
-    <section class="section skills" id="skills">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-label">02 — HABILIDADES</span>
-          <h2 class="section-title">Ferramentas do <em>ofício</em></h2>
-          <p class="section-text">Tecnologias e habilidades que uso para transformar ideias em experiências reais.</p>
-        </div>
-        <div class="skills-grid">
-          <article class="skill-card tilt reveal">
-            <span class="skill-icon"><svg class="ico"><use href="#i-code"/></svg></span>
-            <h3>JavaScript</h3><p>Lógica, interatividade e automações para web e aplicações.</p>
-            <div class="skill-bar"><i style="--w:90%"></i></div>
-          </article>
-          <article class="skill-card tilt reveal">
-            <span class="skill-icon"><svg class="ico"><use href="#i-server"/></svg></span>
-            <h3>Node.js</h3><p>Backends, APIs, integrações e a base dos meus bots Discord.</p>
-            <div class="skill-bar"><i style="--w:85%"></i></div>
-          </article>
-          <article class="skill-card tilt reveal">
-            <span class="skill-icon"><svg class="ico"><use href="#i-terminal"/></svg></span>
-            <h3>Python</h3><p>Scripts, automações e outras áreas da programação.</p>
-            <div class="skill-bar"><i style="--w:80%"></i></div>
-          </article>
-          <article class="skill-card tilt reveal">
-            <span class="skill-icon"><svg class="ico"><use href="#i-html"/></svg></span>
-            <h3>HTML5 & CSS3</h3><p>Markup semântico, animações, responsividade e efeitos 3D.</p>
-            <div class="skill-bar"><i style="--w:92%"></i></div>
-          </article>
-          <article class="skill-card tilt reveal">
-            <span class="skill-icon"><svg class="ico"><use href="#i-robot"/></svg></span>
-            <h3>Discord Bots</h3><p>Automação, moderação e comandos personalizados com discord.js.</p>
-            <div class="skill-bar"><i style="--w:95%"></i></div>
-          </article>
-          <article class="skill-card tilt reveal">
-            <span class="skill-icon"><svg class="ico"><use href="#i-browser"/></svg></span>
-            <h3>Sites & Landing Pages</h3><p>Páginas responsivas e rápidas, do código ao deploy.</p>
-            <div class="skill-bar"><i style="--w:88%"></i></div>
-          </article>
-        </div>
-      </div>
-    </section>
+      <a href="#contato" class="btn btn--pill btn--primary header-cta">
+        Vamos conversar
+        <svg class="ico"><use href="#i-arrow" /></svg>
+      </a>
 
-    <!-- ===================== PROJETOS ===================== -->
-    <section class="section projects" id="projetos">
-      <div class="projects-bg"></div>
-      <div class="container">
-        <div class="section-head section-head--light reveal">
-          <span class="section-label">03 — PROJETOS</span>
-          <h2 class="section-title">Alguns trabalhos <em>em destaque</em></h2>
-          <p class="section-text">Projetos de sites, bots Discord e uma marca própria.</p>
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- ===================== HERO ===================== -->
+      <section class="hero" id="inicio">
+        <div class="hero-bg">
+          <span class="blob blob--1"></span>
+          <span class="blob blob--2"></span>
+          <span class="blob blob--3"></span>
+          <span class="hero-grid"></span>
         </div>
-        <div class="projects-grid">
-          <article class="project-card project-card--wide tilt reveal">
-            <div class="project-media"><img src="assets/imagens/thumb.jpeg" alt="Banner NoelZiinn Scott"></div>
-            <div class="project-copy">
-              <span class="project-tag">Portfólio</span>
-              <h3>Este portfólio</h3>
-              <p>Site feito em HTML5 e CSS3 com efeitos 3D e animações.</p>
-              <a href="https://github.com/Noelziinn" target="_blank" rel="noopener" class="project-link">Ver código →</a>
+
+        <aside class="social-rail" aria-label="Minhas redes">
+          <span class="rail-line"></span>
+          <a
+            href="https://www.instagram.com/noelziinn.lp/"
+            target="_blank"
+            rel="noopener"
+            data-label="Instagram"
+            aria-label="Instagram"
+            ><svg class="ico"><use href="#i-instagram" /></svg
+          ></a>
+          <a
+            href="https://github.com/Noelziinn"
+            target="_blank"
+            rel="noopener"
+            data-label="GitHub"
+            aria-label="GitHub"
+            ><svg class="ico"><use href="#i-github" /></svg
+          ></a>
+          <a
+            href="https://discord.com/users/noelziinn"
+            target="_blank"
+            rel="noopener"
+            data-label="Discord: noelziinn"
+            aria-label="Discord"
+            ><svg class="ico"><use href="#i-discord" /></svg
+          ></a>
+          <a
+            href="https://linkb-bio.vercel.app"
+            target="_blank"
+            rel="noopener"
+            data-label="LinkB"
+            aria-label="LinkB"
+            ><svg class="ico"><use href="#i-link" /></svg
+          ></a>
+          <span class="rail-line"></span>
+        </aside>
+
+        <div class="hero-inner container">
+          <div class="hero-copy">
+            <span class="kicker reveal"
+              >Olá, eu sou
+              <svg class="ico kicker-ico"><use href="#i-code" /></svg
+            ></span>
+            <h1 class="hero-title reveal">
+              <span class="hero-title-line">NoelZiinn</span>
+              <span class="hero-title-line hero-title-line--script"
+                >Scott
+                <span class="dev-badge"
+                  ><svg class="ico"><use href="#i-code" /></svg></span
+              ></span>
+            </h1>
+            <div class="role-pills reveal">
+              <span>Bot Developer</span>
+              <span>Web Developer</span>
+              <span>Problem Solver</span>
             </div>
-          </article>
-
-          <article class="project-card tilt reveal">
-            <div class="project-media project-media--logo"><img src="assets/imagens/NStore.png" alt="Logo NStore"></div>
-            <div class="project-copy">
-              <span class="project-tag">Discord Bots</span>
-              <h3>NStoreBots</h3>
-              <p>Marca focada em bots para Discord: automação, moderação e sistemas sob medida para comunidades.</p>
-              <a href="https://github.com/Noelziinn" target="_blank" rel="noopener" class="project-link">Ver detalhes →</a>
+            <p class="hero-text reveal">
+              Eu crio <strong>experiências digitais modernas</strong> — bots
+              Discord, sites e landing pages com código limpo, automação e
+              implementações criativas.
+            </p>
+            <div class="hero-actions reveal">
+              <a href="#projetos" class="btn btn--primary btn--glow"
+                >Ver projetos <span>→</span></a
+              >
+              <a href="#sobre" class="btn btn--ghost"
+                >Sobre mim <span>→</span></a
+              >
             </div>
-          </article>
-
-          <article class="project-card tilt reveal">
-            <div class="project-media project-media--icon"><img src="assets/imagens/linkB.png" alt="Ícone do LinkB"></div>
-            <div class="project-copy">
-              <span class="project-tag">Em desenvolvimento</span>
-              <h3>LinkB</h3>
-              <p>Um site de links na bio: qualquer pessoa pode reunir redes, projetos e contatos em um só lugar.</p>
-              <a href="https://linkb-bio.vercel.app" target="_blank" rel="noopener" class="project-link">Abrir LinkB →</a>
+            <div class="hero-stats reveal">
+              <div><strong>Sites</strong><span>e landing pages</span></div>
+              <div><strong>Bots</strong><span>para Discord</span></div>
+              <div><strong>Code</strong><span>JS, Node e Python</span></div>
             </div>
-          </article>
+          </div>
+
+          <div class="hero-visual reveal" id="heroVisual">
+            <div class="visual-glow"></div>
+            <div class="visual-ring visual-ring--1"></div>
+            <div class="visual-ring visual-ring--2"></div>
+            <div class="visual-disc"></div>
+            <img
+              src="assets/imagens/about-cutout.png"
+              alt="NoelZiinn Scott"
+              class="visual-character"
+              draggable="false"
+            />
+
+            <a
+              href="https://github.com/Noelziinn"
+              target="_blank"
+              rel="noopener"
+              class="float-card float-card--nstore tilt"
+              data-depth="18"
+            >
+              <img src="assets/imagens/NStore.png" alt="NStore" />
+            </a>
+            <a
+              href="https://linkb-bio.vercel.app"
+              target="_blank"
+              rel="noopener"
+              class="float-card float-card--link tilt"
+              data-depth="24"
+            >
+              <img src="assets/imagens/linkB.png" alt="LinkB" />
+              <span>LinkB</span>
+            </a>
+            <div class="float-chip float-chip--code">
+              <svg class="ico"><use href="#i-code" /></svg>
+            </div>
+            <div class="float-chip float-chip--braces">
+              <svg class="ico"><use href="#i-braces" /></svg>
+            </div>
+            <div class="float-chip float-chip--star">✦</div>
+          </div>
         </div>
+
+        <div class="quick-cards container">
+          <a href="#sobre" class="quick-card tilt reveal">
+            <span class="quick-icon"
+              ><svg class="ico"><use href="#i-user" /></svg
+            ></span>
+            <span class="quick-body"
+              ><strong>Sobre mim</strong><small>Quem está por trás</small></span
+            >
+            <span class="quick-arrow"
+              ><svg class="ico"><use href="#i-arrow" /></svg
+            ></span>
+          </a>
+          <a href="#skills" class="quick-card tilt reveal">
+            <span class="quick-icon"
+              ><svg class="ico"><use href="#i-bolt" /></svg
+            ></span>
+            <span class="quick-body"
+              ><strong>Skills</strong><small>Ferramentas que uso</small></span
+            >
+            <span class="quick-arrow"
+              ><svg class="ico"><use href="#i-arrow" /></svg
+            ></span>
+          </a>
+          <a href="#projetos" class="quick-card tilt reveal">
+            <span class="quick-icon"
+              ><svg class="ico"><use href="#i-bulb" /></svg
+            ></span>
+            <span class="quick-body"
+              ><strong>Projetos</strong><small>Experiências reais</small></span
+            >
+            <span class="quick-arrow"
+              ><svg class="ico"><use href="#i-arrow" /></svg
+            ></span>
+          </a>
+          <a href="#projetos" class="quick-card tilt reveal">
+            <span class="quick-icon"
+              ><svg class="ico"><use href="#i-store" /></svg
+            ></span>
+            <span class="quick-body"
+              ><strong>NStore</strong><small>Minha marca de loja</small></span
+            >
+            <span class="quick-arrow"
+              ><svg class="ico"><use href="#i-arrow" /></svg
+            ></span>
+          </a>
+          <a href="#contato" class="quick-card tilt reveal">
+            <span class="quick-icon"
+              ><svg class="ico"><use href="#i-mail" /></svg
+            ></span>
+            <span class="quick-body"
+              ><strong>Contato</strong><small>Vamos criar algo</small></span
+            >
+            <span class="quick-arrow"
+              ><svg class="ico"><use href="#i-arrow" /></svg
+            ></span>
+          </a>
+        </div>
+
+        <a href="#sobre" class="scroll-hint" aria-label="Rolar para baixo">
+          <span>role para baixo</span>
+          <span class="mouse"><i></i></span>
+        </a>
+      </section>
+
+      <!-- ===================== SOBRE ===================== -->
+      <section class="section about" id="sobre">
+        <div class="container about-grid">
+          <div class="about-media reveal">
+            <div class="banner-frame tilt">
+              <img
+                src="assets/imagens/thumb.jpeg"
+                alt="Banner NoelZiinn Scott"
+              />
+              <span class="frame-gloss"></span>
+            </div>
+            <div class="about-badge">
+              <img
+                src="assets/imagens/about.png"
+                alt="Foto de perfil de NoelZiinn"
+              />
+            </div>
+          </div>
+          <div class="about-copy reveal">
+            <span class="section-label">01 — SOBRE MIM</span>
+            <h2 class="section-title">
+              Criando com <em>propósito</em> e código
+            </h2>
+            <p class="section-text">
+              Sou desenvolvedor focado em criar produtos digitais com
+              <strong>código limpo</strong> e <strong>funcionalidade</strong>.
+              Trabalho com bots Discord, Web Sites e Landing Pages — entre
+              outras áreas.
+            </p>
+            <p class="section-text">
+              Também sou o criador da <strong>NStoreBots</strong>, marca focada
+              em bots para Discord, e do <strong>LinkB</strong>, um site para
+              você organizar seus links, e deixar um link na bio, LinkB ainda
+              está em desenvolvimento.
+            </p>
+            <div class="about-tags">
+              <span>JavaScript</span><span>Node.js</span><span>Python</span
+              ><span>Automação</span>
+            </div>
+            <a href="#contato" class="btn btn--primary"
+              >Vamos trabalhar juntos <span>→</span></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== SKILLS ===================== -->
+      <section class="section skills" id="skills">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-label">02 — HABILIDADES</span>
+            <h2 class="section-title">Ferramentas do <em>ofício</em></h2>
+            <p class="section-text">
+              Tecnologias e habilidades que uso para transformar ideias em
+              experiências reais.
+            </p>
+          </div>
+          <div class="skills-grid">
+            <article class="skill-card tilt reveal">
+              <span class="skill-icon"
+                ><svg class="ico"><use href="#i-code" /></svg
+              ></span>
+              <h3>JavaScript</h3>
+              <p>Lógica, interatividade e automações para web e aplicações.</p>
+              <div class="skill-bar"><i style="--w: 90%"></i></div>
+            </article>
+            <article class="skill-card tilt reveal">
+              <span class="skill-icon"
+                ><svg class="ico"><use href="#i-server" /></svg
+              ></span>
+              <h3>Node.js</h3>
+              <p>Backends, APIs, integrações e a base dos meus bots Discord.</p>
+              <div class="skill-bar"><i style="--w: 85%"></i></div>
+            </article>
+            <article class="skill-card tilt reveal">
+              <span class="skill-icon"
+                ><svg class="ico"><use href="#i-terminal" /></svg
+              ></span>
+              <h3>Python</h3>
+              <p>Scripts, automações e outras áreas da programação.</p>
+              <div class="skill-bar"><i style="--w: 80%"></i></div>
+            </article>
+            <article class="skill-card tilt reveal">
+              <span class="skill-icon"
+                ><svg class="ico"><use href="#i-html" /></svg
+              ></span>
+              <h3>HTML5 & CSS3</h3>
+              <p>Markup semântico, animações, responsividade e efeitos 3D.</p>
+              <div class="skill-bar"><i style="--w: 92%"></i></div>
+            </article>
+            <article class="skill-card tilt reveal">
+              <span class="skill-icon"
+                ><svg class="ico"><use href="#i-robot" /></svg
+              ></span>
+              <h3>Discord Bots</h3>
+              <p>
+                Automação, moderação e comandos personalizados com discord.js.
+              </p>
+              <div class="skill-bar"><i style="--w: 95%"></i></div>
+            </article>
+            <article class="skill-card tilt reveal">
+              <span class="skill-icon"
+                ><svg class="ico"><use href="#i-browser" /></svg
+              ></span>
+              <h3>Sites & Landing Pages</h3>
+              <p>Páginas responsivas e rápidas, do código ao deploy.</p>
+              <div class="skill-bar"><i style="--w: 88%"></i></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== PROJETOS ===================== -->
+      <section class="section projects" id="projetos">
+        <div class="projects-bg"></div>
+        <div class="container">
+          <div class="section-head section-head--light reveal">
+            <span class="section-label">03 — PROJETOS</span>
+            <h2 class="section-title">Alguns trabalhos <em>em destaque</em></h2>
+            <p class="section-text">
+              Projetos de sites, bots Discord e uma marca própria.
+            </p>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card project-card--wide tilt reveal">
+              <div class="project-media">
+                <img
+                  src="assets/imagens/thumb.jpeg"
+                  alt="Banner NoelZiinn Scott"
+                />
+              </div>
+              <div class="project-copy">
+                <span class="project-tag">Portfólio</span>
+                <h3>Este portfólio</h3>
+                <p>Site feito em HTML5 e CSS3 com efeitos 3D e animações.</p>
+                <a
+                  href="https://github.com/Noelziinn"
+                  target="_blank"
+                  rel="noopener"
+                  class="project-link"
+                  >Ver código →</a
+                >
+              </div>
+            </article>
+
+            <article class="project-card tilt reveal">
+              <div class="project-media project-media--logo">
+                <img src="assets/imagens/NStore.png" alt="Logo NStore" />
+              </div>
+              <div class="project-copy">
+                <span class="project-tag">Discord Bots</span>
+                <h3>NStoreBots</h3>
+                <p>
+                  Marca focada em bots para Discord: automação, moderação e
+                  sistemas sob medida para comunidades.
+                </p>
+                <a
+                  href="https://github.com/Noelziinn"
+                  target="_blank"
+                  rel="noopener"
+                  class="project-link"
+                  >Ver detalhes →</a
+                >
+              </div>
+            </article>
+
+            <article class="project-card tilt reveal">
+              <div class="project-media project-media--icon">
+                <img src="assets/imagens/linkB.png" alt="Ícone do LinkB" />
+              </div>
+              <div class="project-copy">
+                <span class="project-tag">Em desenvolvimento</span>
+                <h3>LinkB</h3>
+                <p>
+                  Um site de links na bio: qualquer pessoa pode reunir redes,
+                  projetos e contatos em um só lugar.
+                </p>
+                <a
+                  href="https://linkb-bio.vercel.app"
+                  target="_blank"
+                  rel="noopener"
+                  class="project-link"
+                  >Abrir LinkB →</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CONTATO ===================== -->
+      <section class="section contact" id="contato">
+        <div class="container contact-inner">
+          <div class="contact-copy reveal">
+            <span class="section-label">04 — CONTATO</span>
+            <h2 class="section-title">Vamos criar algo <em>incrível</em>?</h2>
+            <p class="section-text">
+              Tem um projeto em mente? Um bot Discord, um site ou uma landing
+              page? Me chama no Instagram, é onde estou mais ativo.
+            </p>
+            <a
+              href="https://www.instagram.com/noelziinn.lp/"
+              target="_blank"
+              rel="noopener"
+              class="btn btn--primary btn--glow"
+            >
+              Falar comigo no Instagram
+              <svg class="ico"><use href="#i-arrow" /></svg>
+            </a>
+          </div>
+
+          <div class="contact-socials reveal">
+            <a
+              href="https://www.instagram.com/noelziinn.lp/"
+              target="_blank"
+              rel="noopener"
+              class="social-card tilt"
+            >
+              <span class="social-icon"
+                ><svg class="ico"><use href="#i-instagram" /></svg
+              ></span>
+              <span class="social-info"
+                ><strong>Instagram</strong
+                ><small>@noelziinn.lp · contato direto</small></span
+              >
+              <svg class="ico social-arrow"><use href="#i-arrow" /></svg>
+            </a>
+            <a
+              href="https://github.com/Noelziinn"
+              target="_blank"
+              rel="noopener"
+              class="social-card tilt"
+            >
+              <span class="social-icon"
+                ><svg class="ico"><use href="#i-github" /></svg
+              ></span>
+              <span class="social-info"
+                ><strong>GitHub</strong><small>/Noelziinn</small></span
+              >
+              <svg class="ico social-arrow"><use href="#i-arrow" /></svg>
+            </a>
+            <a
+              href="https://linkb-bio.vercel.app"
+              target="_blank"
+              rel="noopener"
+              class="social-card tilt"
+            >
+              <span class="social-icon"
+                ><svg class="ico"><use href="#i-link" /></svg
+              ></span>
+              <span class="social-info"
+                ><strong>LinkB</strong><small>linkb-bio.vercel.app</small></span
+              >
+              <svg class="ico social-arrow"><use href="#i-arrow" /></svg>
+            </a>
+            <a
+              href="https://discord.com/users/noelziinn"
+              target="_blank"
+              rel="noopener"
+              class="social-card tilt"
+            >
+              <span class="social-icon"
+                ><svg class="ico"><use href="#i-discord" /></svg
+              ></span>
+              <span class="social-info"
+                ><strong>Discord</strong><small>@noelziinn</small></span
+              >
+              <svg class="ico social-arrow"><use href="#i-arrow" /></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a href="#inicio" class="brand"
+          ><span class="brand-mark">NS</span
+          ><span class="brand-name">NoelZiinn <em>Scott</em></span></a
+        >
+        <p>© <span id="year"></span> NoelZiinn Scott.</p>
+        <a href="#inicio" class="back-top">Voltar ao topo ↑</a>
       </div>
-    </section>
+    </footer>
 
-    <!-- ===================== CONTATO ===================== -->
-    <section class="section contact" id="contato">
-      <div class="container contact-inner">
-        <div class="contact-copy reveal">
-          <span class="section-label">04 — CONTATO</span>
-          <h2 class="section-title">Vamos criar algo <em>incrível</em>?</h2>
-          <p class="section-text">
-            Tem um projeto em mente? Um bot Discord, um site ou uma landing page?
-            Me chama no Instagram, é onde estou mais ativo.
-          </p>
-          <a href="https://www.instagram.com/noelziinn.lp/" target="_blank" rel="noopener" class="btn btn--primary btn--glow">
-            Falar comigo no Instagram <svg class="ico"><use href="#i-arrow"/></svg>
-          </a>
-        </div>
-
-        <div class="contact-socials reveal">
-          <a href="https://www.instagram.com/noelziinn.lp/" target="_blank" rel="noopener" class="social-card tilt">
-            <span class="social-icon"><svg class="ico"><use href="#i-instagram"/></svg></span>
-            <span class="social-info"><strong>Instagram</strong><small>@noelziinn.lp · contato direto</small></span>
-            <svg class="ico social-arrow"><use href="#i-arrow"/></svg>
-          </a>
-          <a href="https://github.com/Noelziinn" target="_blank" rel="noopener" class="social-card tilt">
-            <span class="social-icon"><svg class="ico"><use href="#i-github"/></svg></span>
-            <span class="social-info"><strong>GitHub</strong><small>/Noelziinn</small></span>
-            <svg class="ico social-arrow"><use href="#i-arrow"/></svg>
-          </a>
-          <a href="https://linkb-bio.vercel.app" target="_blank" rel="noopener" class="social-card tilt">
-            <span class="social-icon"><svg class="ico"><use href="#i-link"/></svg></span>
-            <span class="social-info"><strong>LinkB</strong><small>linkb-bio.vercel.app</small></span>
-            <svg class="ico social-arrow"><use href="#i-arrow"/></svg>
-          </a>
-          <a href="https://discord.com/users/noelziinn" target="_blank" rel="noopener" class="social-card tilt">
-            <span class="social-icon"><svg class="ico"><use href="#i-discord"/></svg></span>
-            <span class="social-info"><strong>Discord</strong><small>@noelziinn</small></span>
-            <svg class="ico social-arrow"><use href="#i-arrow"/></svg>
-          </a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <a href="#inicio" class="brand"><span class="brand-mark">NS</span><span class="brand-name">NoelZiinn <em>Scott</em></span></a>
-      <p>Feito com HTML5, CSS3, um toque de 3D e ajuda de IA. © <span id="year"></span> NoelZiinn Scott.</p>
-      <a href="#inicio" class="back-top">Voltar ao topo ↑</a>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
