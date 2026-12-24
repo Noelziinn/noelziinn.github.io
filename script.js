@@ -128,4 +128,51 @@
   /* ---------- ANO ---------- */
   const year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
+
+  /* ---------- CONTADOR DE VISITAS ---------- */
+  function initVisitCounter() {
+    const box = document.querySelector('[data-visit-counter]');
+    if (!box) return;
+    const api = (box.dataset.api || '').trim().replace(/\/+$/, '');
+    const countEl = document.getElementById('visitCount');
+    const onlineEl = document.getElementById('onlineCount');
+    if (!api || !countEl) return;
+
+    function getVisitorId() {
+      const key = 'nv_visitor_id';
+      try {
+        let id = localStorage.getItem(key);
+        if (!id || !/^[a-zA-Z0-9_-]{8,64}$/.test(id)) {
+          const random = window.crypto && window.crypto.randomUUID
+            ? window.crypto.randomUUID()
+            : 'v' + Date.now() + Math.random().toString(36).slice(2);
+          id = random.replace(/-/g, '');
+          localStorage.setItem(key, id);
+        }
+        return id;
+      } catch (_) {
+        return 'anon-' + Math.random().toString(36).slice(2);
+      }
+    }
+
+    fetch(api + '/api/visit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ visitorId: getVisitorId() }),
+      keepalive: true,
+    })
+      .then(res => (res.ok ? res.json() : Promise.reject()))
+      .then(data => {
+        if (typeof data.total === 'number') {
+          countEl.textContent = data.total.toLocaleString('pt-BR');
+        }
+        if (onlineEl && typeof data.online === 'number') {
+          onlineEl.textContent = String(data.online);
+        }
+      })
+      .catch(() => {
+        /* API indisponível: mantém o contador em "—" sem afetar o site */
+      });
+  }
+  initVisitCounter();
 })();

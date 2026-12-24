@@ -1,0 +1,8 @@
+name = "noelziinn-visitas"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "portfolio-visits"
+database_id = "f9c0dfbd-39d6-412a-a553-1ecc90e74048"

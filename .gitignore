@@ -1,1 +1,3 @@
 geradores/
+.wrangler/
+node_modules/

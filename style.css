@@ -249,11 +249,15 @@ button,input,textarea{font:inherit}
 .hero-text{max-width:520px;font-size:16px;line-height:1.75;color:var(--muted)}
 .hero-text strong{color:var(--ink)}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.hero-stats{display:flex;gap:28px;margin-top:36px}
+.hero-stats{display:flex;gap:28px;margin-top:36px;flex-wrap:wrap}
 .hero-stats div{display:flex;flex-direction:column;position:relative;padding-right:28px}
 .hero-stats div+div::before{content:'';position:absolute;left:-14px;top:4px;height:34px;width:1px;background:var(--b3)}
 .hero-stats strong{font-size:24px;color:#2D86D8;line-height:1}
 .hero-stats span{font-size:11px;color:var(--muted);margin-top:5px}
+.online-badge{display:inline-flex;align-items:center;gap:4px;color:#2D86D8;font-weight:600}
+.online-badge span{margin-top:0}
+.live-dot{width:6px;height:6px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.18);display:inline-block;animation:livePulse 2s ease-in-out infinite}
+@keyframes livePulse{50%{box-shadow:0 0 0 5px rgba(34,197,94,.06)}}
 
 /* hero visual 3D */
 .hero-visual{position:relative;aspect-ratio:1/1.02;perspective:1100px;transform-style:preserve-3d}
@@ -422,6 +426,7 @@ button,input,textarea{font:inherit}
 .site-footer .brand-name{color:#fff}
 .site-footer .brand-name em{color:var(--cyan)}
 .footer-inner p{font-size:12px;margin:0}
+.footer-privacy{display:block;font-size:10px;opacity:.55;margin-top:4px}
 .back-top{font-size:12px;font-weight:600;color:var(--cyan)}
 
 /* ===================== TILT + REVEAL ===================== */
@@ -492,7 +497,8 @@ body.loaded .hero .quick-card:nth-child(5){animation-delay:.93s}
   .kicker{font-size:19px}
   .quick-cards{grid-template-columns:repeat(2,1fr)}
   .quick-card:last-child{grid-column:span 2}
-  .hero-stats{gap:14px}
+  .hero-stats{gap:14px;row-gap:10px}
+  .hero-stats div+div::before{display:none}
   .hero-stats strong{font-size:20px}
   .skills-grid{grid-template-columns:1fr}
   .section{padding:80px 0}
