@@ -155,6 +155,16 @@ button,input,textarea{font:inherit}
 }
 .brand-name{font-weight:700;font-size:16px;letter-spacing:-.3px;white-space:nowrap}
 .brand-name em{font-family:'Dancing Script',cursive;font-weight:700;color:#3E9BE8;font-style:normal;font-size:18px}
+.nav-visits{
+  display:inline-flex;align-items:center;gap:6px;white-space:nowrap;
+  padding:8px 13px;border-radius:99px;
+  background:rgba(186,231,255,.45);border:1px solid rgba(255,255,255,.85);
+  font-size:11px;color:var(--muted);
+}
+.nav-visits strong{font-size:13px;font-weight:700;color:#2D86D8}
+.nav-visits-online{font-weight:600;color:#3E9BE8}
+.live-dot{width:6px;height:6px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.18);display:inline-block;animation:livePulse 2s ease-in-out infinite}
+@keyframes livePulse{50%{box-shadow:0 0 0 5px rgba(34,197,94,.06)}}
 .nav{display:flex;align-items:center;gap:4px}
 .nav-link{position:relative;padding:10px 14px;border-radius:99px;font-size:14px;font-weight:500;color:var(--muted);transition:color .25s,background .25s}
 .nav-link:hover,.nav-link.active{color:var(--ink);background:rgba(120,198,255,.18)}
@@ -249,15 +259,11 @@ button,input,textarea{font:inherit}
 .hero-text{max-width:520px;font-size:16px;line-height:1.75;color:var(--muted)}
 .hero-text strong{color:var(--ink)}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.hero-stats{display:flex;gap:28px;margin-top:36px;flex-wrap:wrap}
+.hero-stats{display:flex;gap:28px;margin-top:36px}
 .hero-stats div{display:flex;flex-direction:column;position:relative;padding-right:28px}
 .hero-stats div+div::before{content:'';position:absolute;left:-14px;top:4px;height:34px;width:1px;background:var(--b3)}
 .hero-stats strong{font-size:24px;color:#2D86D8;line-height:1}
 .hero-stats span{font-size:11px;color:var(--muted);margin-top:5px}
-.online-badge{display:inline-flex;align-items:center;gap:4px;color:#2D86D8;font-weight:600}
-.online-badge span{margin-top:0}
-.live-dot{width:6px;height:6px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.18);display:inline-block;animation:livePulse 2s ease-in-out infinite}
-@keyframes livePulse{50%{box-shadow:0 0 0 5px rgba(34,197,94,.06)}}
 
 /* hero visual 3D */
 .hero-visual{position:relative;aspect-ratio:1/1.02;perspective:1100px;transform-style:preserve-3d}
@@ -461,6 +467,11 @@ body.loaded .hero .quick-card:nth-child(5){animation-delay:.93s}
   .hero-copy{padding-left:72px}
 }
 @media (max-width:1080px){
+  .site-header{gap:12px;padding-left:14px}
+  .nav-link{padding:9px 10px;font-size:13px}
+  .header-cta{padding:11px 16px;font-size:13px}
+  .nav-visits{padding:7px 10px;gap:5px}
+  .nav-visits-label,.nav-visits-online{display:none}
   .quick-cards{grid-template-columns:repeat(3,1fr)}
   .hero-inner{grid-template-columns:1fr 1fr;gap:20px}
   .hero-title{font-size:clamp(58px,8vw,90px)}
@@ -477,6 +488,7 @@ body.loaded .hero .quick-card:nth-child(5){animation-delay:.93s}
   .nav.open{opacity:1;visibility:visible;transform:none}
   .menu-toggle{display:flex}
   .header-cta{display:none}
+  .nav-visits{margin-right:2px}
   .hero-inner,.about-grid,.contact-inner{grid-template-columns:1fr;gap:44px}
   .hero-visual{max-width:520px;margin-inline:auto;width:100%}
   .hero-copy{text-align:center}
@@ -491,14 +503,15 @@ body.loaded .hero .quick-card:nth-child(5){animation-delay:.93s}
 }
 @media (max-width:600px){
   .container{width:calc(100% - 32px)}
-  .site-header{width:calc(100% - 24px);top:12px}
+  .site-header{width:calc(100% - 24px);top:12px;gap:10px;padding-left:12px}
+  .nav-visits{padding:7px 10px;gap:5px}
+  .nav-visits-label,.nav-visits-online{display:none}
   .hero{padding-top:120px}
   .hero-title{font-size:clamp(52px,15vw,76px);letter-spacing:-2px}
   .kicker{font-size:19px}
   .quick-cards{grid-template-columns:repeat(2,1fr)}
   .quick-card:last-child{grid-column:span 2}
-  .hero-stats{gap:14px;row-gap:10px}
-  .hero-stats div+div::before{display:none}
+  .hero-stats{gap:14px}
   .hero-stats strong{font-size:20px}
   .skills-grid{grid-template-columns:1fr}
   .section{padding:80px 0}

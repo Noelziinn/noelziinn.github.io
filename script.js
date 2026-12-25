@@ -163,11 +163,13 @@
     })
       .then(res => (res.ok ? res.json() : Promise.reject()))
       .then(data => {
-        if (typeof data.total === 'number') {
-          countEl.textContent = data.total.toLocaleString('pt-BR');
-        }
-        if (onlineEl && typeof data.online === 'number') {
-          onlineEl.textContent = String(data.online);
+        const total = typeof data.total === 'number' ? data.total : null;
+        const online = typeof data.online === 'number' ? data.online : null;
+        if (total !== null) countEl.textContent = total.toLocaleString('pt-BR');
+        if (onlineEl && online !== null) onlineEl.textContent = String(online);
+        if (total !== null) {
+          box.title = total.toLocaleString('pt-BR') + ' visita(s)'
+            + (online !== null ? ' · ' + online + ' online agora' : '');
         }
       })
       .catch(() => {
